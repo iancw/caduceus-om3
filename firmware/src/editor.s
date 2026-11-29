@@ -10945,7 +10945,7 @@ gs_zk:
  ret [d2],8
  .balign 4
 
-/* The look in the photo (docs/superpowers/specs/2026-11-10-look-in-photo-xmp-design.md): the JPEG's XMP writer 0x60455cfa
+/* The look in the photo (docs/FORMATS.md "XMP fields"): the JPEG's XMP writer 0x60455cfa
  * (called once per JPEG as `call 0x60455cfa,[d2],8`, a1 = where the APP1 segment goes) starts with `mov 255,d0; movbu d0,(a1)`.
  * Those two instructions are replaced by a jump here: code block +160 (xb_xmp) gets the packet buffer 0x62a982e6 (the
  * writer copies it, 2301 bytes, a few instructions later) and may rewrite it with the look; then the two instructions run

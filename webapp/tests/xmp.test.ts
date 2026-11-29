@@ -1,4 +1,4 @@
-// The look in the photo (docs/superpowers/specs/2026-11-10-look-in-photo-xmp-design.md): the reference formatter and the
+// The look in the photo (docs/FORMATS.md "XMP fields"): the reference formatter and the
 // reader. Field names, order and ranges come from docs/xmp-fields.json; exact text from docs/xmp-golden.json.
 import { execFileSync } from 'node:child_process';
 import { mkdtempSync, readFileSync, writeFileSync } from 'node:fs';

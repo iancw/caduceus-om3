@@ -9959,8 +9959,8 @@ Runtime address = decoded-file address - 0x50000000 + 0x60021020 (`research/tool
 
 
 ### The look in the photo: built and emulator-tested (2026-11-10, branch `feature/look-in-photo-xmp`; emulator only, NOT camera-tested)
-Design: `docs/superpowers/specs/2026-11-10-look-in-photo-xmp-design.md`; fields: `docs/FORMATS.md` "XMP fields (v1)", `docs/xmp-fields.json`
-(single source of truth), `docs/xmp-golden.json` (exact expected text). Plan and ledger rulings: `docs/superpowers/plans/`.
+Fields: `docs/FORMATS.md` "XMP fields (v1)", `docs/xmp-fields.json`
+(single source of truth), `docs/xmp-golden.json` (exact expected text).
 - **What it does:** a hook at the stock JPEG XMP writer's entry (0x60455cfa; the two displaced instructions `mov 255,d0; movbu d0,(a1)`
   run in the stub, back at 0x60455cff) calls code block entry +152 (`xb_xmp`, xblock.s) once per JPEG. It reads the effective COLOR (getter 63153),
   captures the settings with the editor's `pf_capto` into a scratch record, finds the film (P+LIDX+k = look 1..5; name from the loaded

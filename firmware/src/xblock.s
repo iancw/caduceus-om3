@@ -3133,7 +3133,7 @@ xb_wgp:                           /* per glyph: row pointer (+0), width (+20), x
  .long 0, 0, 0, 0, 0
  .long 0, 0, 0, 0, 0
  .long 0, 0, 0, 0, 0
-/* ---- The look in the photo (docs/superpowers/specs/2026-11-10-look-in-photo-xmp-design.md, docs/FORMATS.md "XMP fields").
+/* ---- The look in the photo (docs/FORMATS.md "XMP fields").
  * xb_xmp (+152): the stock JPEG XMP writer (0x60455cfa) is hooked to call this once per JPEG with a0 = the 2301-byte packet
  * buffer (0x62a982e6). It rewrites the packet from the closing quote of xmp:Rating="N" up to the end marker: our cad: fields
  * (when COLOR 1..4 is the effective profile) + the stock tail + blank padding; the packet length, the end marker and the
